@@ -1,0 +1,16 @@
+// Velocity from Seismic Displacement of a Building Floor
+clc; clear;
+
+t = 0:0.01:3;            // time [s]
+u = 0.05*sin(4*t);       // displacement [m]
+v = 0.2*cos(4*t);        // velocity [m/s]
+
+// Velocity at t=1 s
+mprintf("Velocity at t=1 s = %.4f m/s\n", 0.2*cos(4*1));
+
+// Plots
+subplot(2,1,1)
+plot(t,u), xtitle("Displacement u(t)","t [s]","u [m]")
+
+subplot(2,1,2)
+plot(t,v), xtitle("Velocity v(t)","t [s]","v [m/s]")
